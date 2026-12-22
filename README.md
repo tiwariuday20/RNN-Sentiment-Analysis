@@ -108,3 +108,88 @@ Evaluated the trained model on the test dataset using classification accuracy.
 
 
 ⭐ If you find this project useful, consider giving it a star!
+
+## 📊 Results
+
+| Metric | Result |
+|---|---:|
+| Dataset Size | 50,000 |
+| Training Samples | 40,000 |
+| Testing Samples | 10,000 |
+| TF-IDF Features | 5,000 |
+| Epochs | 10 |
+| Hidden Units | 128 |
+| Test Accuracy | **85.05%** |
+
+## 🚀 Installation and Execution
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/RNN-Sentiment-Analysis.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd RNN-Sentiment-Analysis
+```
+
+### 3. Install dependencies
+
+```bash
+pip install pandas numpy scikit-learn nltk torch torchvision torchaudio jupyter
+```
+
+### 4. Add the dataset
+
+Place `IMDB Dataset.csv` in the project directory.
+
+### 5. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open `RNN_for_sentimentanalysis.ipynb` and execute the cells.
+
+## 📁 Project Structure
+
+```text
+RNN-Sentiment-Analysis/
+│
+├── RNN_for_sentimentanalysis.ipynb
+├── IMDB Dataset.csv
+├── requirements.txt
+└── README.md
+```
+
+## 📚 Concepts Learned
+
+- Natural Language Processing (NLP)
+- Text preprocessing
+- TF-IDF Vectorization
+- Label Encoding
+- Recurrent Neural Networks
+- Forward Propagation
+- Backpropagation Through Time (BPTT)
+- Binary Classification
+- Model Training and Evaluation
+- PyTorch and GPU Computing
+
+## 🔮 Future Improvements
+
+- Experiment with LSTM and GRU architectures.
+- Implement word embeddings using Word2Vec or GloVe.
+- Use sequence-based tokenization instead of TF-IDF features.
+- Evaluate precision, recall and F1-score.
+- Experiment with dropout and hyperparameter tuning.
+- Compare RNN, LSTM and GRU performance.
+
+## 👨‍💻 Author
+
+**Uday**
+
+Information Technology Engineering Student | Interested in Deep Learning, Machine Learning and AI.
+
+---
